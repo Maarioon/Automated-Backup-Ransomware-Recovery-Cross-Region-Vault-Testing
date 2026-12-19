@@ -1,6 +1,6 @@
 # Automated Backup, Ransomware Recovery & Cross-Region Vault Testing
 
-> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md).** It walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
+> **New here? Start with the [step-by-step guide](docs/STEP-BY-STEP.md)** and the **[hands-on walkthrough](docs/WALKTHROUGH.md).** The guide walks through prerequisites, setup, building each component, deploying, verifying, troubleshooting and adapting the project to your own.
 
 Backups that survive an attacker: locked cross-region vaults, S3 Object Lock, mass-change detection and automated restore drills that check dependencies, not just data.
 
